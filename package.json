@@ -1,0 +1,29 @@
+{
+  "name": "atividade-1---reajuste-de-sal-rio",
+  "version": "1.0.0",
+  "description": "Atividade 1 Reajuste de salario",
+  "keywords": [
+    "atividade",
+    "http",
+    "node"
+  ],
+  "homepage": "https://github.com/Wellington-Gutierres/Atividade-1---Reajuste-de-sal-rio#readme",
+  "bugs": {
+    "url": "https://github.com/Wellington-Gutierres/Atividade-1---Reajuste-de-sal-rio/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/Wellington-Gutierres/Atividade-1---Reajuste-de-sal-rio.git"
+  },
+  "license": "ISC",
+  "author": "Wellington Gutierres",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "start": "node index.js",
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
